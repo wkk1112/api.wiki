@@ -14,6 +14,7 @@
 - 1.2 [获取行情](https://github.com/wkk1112/api/wiki/1.2-%E8%8E%B7%E5%8F%96%E8%A1%8C%E6%83%85)
 - 1.3 [获取深度](https://github.com/wkk1112/api/wiki/1.3-%E8%8E%B7%E5%8F%96%E6%B7%B1%E5%BA%A6)
 - 1.4 [获取历史成交数据](https://github.com/wkk1112/api/wiki/1.4-%E8%8E%B7%E5%8F%96%E5%8E%86%E5%8F%B2%E6%88%90%E4%BA%A4%E6%95%B0%E6%8D%AE)
+- 1.5 [获取交易对精度](https://github.com/wkk1112/api/wiki/1.5-获取交易对精度)
 
 ### 私有接口
 
