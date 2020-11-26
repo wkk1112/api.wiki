@@ -85,6 +85,7 @@ Content-Type: application/json
 - 5.客户端可以随机加上一些键值对，有助于防止泄露SecretKey的概率，但是参与的话，都需要验签，同时，不能超过20个键值对。
 
 **接口列表总览：**
+- 2.0 [获取交易对精度](https://github.com/wkk1112/api/wiki/2.0-获取交易对精度)
 - 2.1 [获取资产信息](https://github.com/wkk1112/api/wiki/2.1-%E8%8E%B7%E5%8F%96%E8%B5%84%E4%BA%A7%E4%BF%A1%E6%81%AF)
 - 2.2 [下单](https://github.com/wkk1112/api/wiki/2.2-%E4%B8%8B%E5%8D%95)
 - 2.3 [获取委托单](https://github.com/wkk1112/api/wiki/2.3-%E8%8E%B7%E5%8F%96%E5%B8%82%E5%9C%BA%E5%8D%95%E4%B8%AA%E5%A7%94%E6%89%98%E5%8D%95)
@@ -95,4 +96,3 @@ Content-Type: application/json
 - 2.8 [获取提现地址](https://github.com/wkk1112/api/wiki/2.8-%E8%8E%B7%E5%8F%96%E6%8F%90%E7%8E%B0%E5%9C%B0%E5%9D%80)
 - 2.9 [获取提现记录](https://github.com/wkk1112/api/wiki/2.9-%E8%8E%B7%E5%8F%96%E6%8F%90%E7%8E%B0%E8%AE%B0%E5%BD%95)
 - 2.10 [提现](https://github.com/wkk1112/api/wiki/2.10-%E6%8F%90%E7%8E%B0)
-- 2.11 [获取交易对精度](https://github.com/wkk1112/api/wiki/2.11-获取交易对精度)
